@@ -1,0 +1,6 @@
+asl_alphabet_test/
+feedback_images/
+*.h5
+*.keras
+class_indices.json
+backend/venv/
